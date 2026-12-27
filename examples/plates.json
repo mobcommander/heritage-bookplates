@@ -1,0 +1,41 @@
+{
+  "contact_sheet_caption": "Example heritage bookplates  ·  3 × 4 in at 500 dpi",
+  "defaults": {
+    "header": "EX LIBRIS",
+    "paper": [
+      246,
+      240,
+      226
+    ],
+    "gold": [
+      140,
+      104,
+      38
+    ]
+  },
+  "plates": [
+    {
+      "file": "tamsin-calder",
+      "art": "art/tamsin-calder.png",
+      "name_lines": [
+        "Tamsin Reed Calder"
+      ],
+      "heritage_line": "CALDER  ·  FENWICK",
+      "ink": "#1b2a4e"
+    },
+    {
+      "file": "clara-marlow",
+      "art": "art/clara-marlow.png",
+      "name_lines": [
+        {
+          "text": "Née Whitcombe",
+          "style": "small"
+        },
+        "Clara June Marlow"
+      ],
+      "heritage_line": "MARLOW  ·  WHITCOMBE",
+      "ink": "#18565c",
+      "motto": "Labore et fide"
+    }
+  ]
+}
